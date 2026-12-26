@@ -1,3 +1,59 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# VibeVoice: Long Multi-Speaker Text to Speech for Podcasts
+
+**VibeVoice generates expressive conversations of up to 90 minutes with up to 4 speakers from a written script. This is a copy of the community version of the project.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=ivppvgjqAtg"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **SECourses keeps this copy for its Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Questions? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [vibevoice-community/VibeVoice](https://github.com/vibevoice-community/VibeVoice)
+
+VibeVoice came from Microsoft, which later removed the original code. The vibevoice-community project preserves it and adds unofficial training code. The 1.5B model writes about 90 minutes of audio in one run, and the Large model about 45 minutes.
+
+VibeVoice is not one of the engines in the SECourses voice app. The posts and videos below cover IndexTTS 2.5 and OmniVoice for voice cloning and long narration.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ivppvgjqAtg"><img src="https://img.youtube.com/vi/ivppvgjqAtg/maxresdefault.jpg" width="100%" alt="Speak 600+ Languages with a Cloned AI Voice: Ultimate TTS and OmniVoice on Windows"></a><br><a href="https://www.youtube.com/watch?v=ivppvgjqAtg"><b>Speak 600+ Languages with a Cloned AI Voice: Ultimate TTS and OmniVoice on Windows</b></a><br><a href="https://furkangozukara.com/videos/i-trained-my-own-ai-voice-on-my-pc-and-users-rate-it-above-elevenlabs/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=jf5IlYaJvdc"><img src="https://img.youtube.com/vi/jf5IlYaJvdc/maxresdefault.jpg" width="100%" alt="Narrate a Whole Story in Your Own Voice: IndexTTS 2.5 Long-Form Text to Speech"></a><br><a href="https://www.youtube.com/watch?v=jf5IlYaJvdc"><b>Narrate a Whole Story in Your Own Voice: IndexTTS 2.5 Long-Form Text to Speech</b></a><br><a href="https://furkangozukara.com/videos/make-your-voice-say-words-you-never-recorded-indextts-2-5-voice/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Best Local TTS Voice Cloning in 2026 With IndexTTS 2.5, OmniVoice and AuK](https://furkangozukara.com/guides/best-local-tts-voice-cloning/): Best local TTS voice cloning 2026 options compared, with IndexTTS 2.5, OmniVoice and AuK for cloning and training, RVC for conversion, and GPUs from 6 GB.
+- [Local ElevenLabs Alternative: Voice Cloning, TTS, Transcription and AI Music on Your Own GPU](https://furkangozukara.com/guides/elevenlabs-alternative-local-voice-cloning-tts/): Looking for an ElevenLabs alternative? Run voice cloning, offline text to speech, transcription, music and lip sync locally on your own GPU. Apps and speeds.
+- [AI Text to Speech (TTS), Voice Cloning & Speech to Text Tutorials](https://furkangozukara.com/playlists/tts-tutorials/): Generate natural speech from text and clone a voice from a short sample on your own PC.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ultimate TTS: Voice Cloning & Training App With IndexTTS 2.5 & OmniVoice](https://www.patreon.com/posts/139297407)**: Ultimate Text to Speech Generator clones any voice from a short clip and trains your own voice; IndexTTS 2.5 made 31 s of speech in 18 s on an RTX 5090. ([guide](https://furkangozukara.com/apps/ultimate-tts-voice-cloning-training-app-with-indextts-2-5-omnivoice/))
+- **[IndexTTS 2.5 Premium Guide: Voice Cloning, Training & Audiobooks](https://www.patreon.com/posts/168604730)**: IndexTTS 2.5 Premium guide to the SECourses voice cloning and generation app: long-form narration, LoRA/DoRA voice training, batches and low-VRAM setup. ([guide](https://furkangozukara.com/apps/indextts-2-5-premium-guide-voice-cloning-training-audiobooks/))
+- **[Ultimate TTS Tutorial: Voice Training & Cloning in 600+ Languages](https://www.patreon.com/posts/171602864)**: Ultimate TTS full Windows tutorial covering voice cloning, automatic take selection, multilingual speech and OmniVoice full fine-tuning in 600+ languages. ([guide](https://furkangozukara.com/apps/ultimate-tts-tutorial-voice-training-cloning-in-600-languages/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 > [!IMPORTANT]
 > This is a community-maintained fork of VibeVoice. Following the removal of the official VibeVoice repository, this fork serves to preserve the codebase and maintain accessibility for the community while also introducing additional functionality (such as unofficial training/fine-tuning implementations)
 
